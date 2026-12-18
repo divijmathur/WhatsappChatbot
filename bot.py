@@ -1,6 +1,4 @@
 from flask import Flask,request
-import requests
-import time
 from twilio.twiml.messaging_response import MessagingResponse
 
 app = Flask(__name__)
@@ -61,5 +59,3 @@ def bot():
 
 if __name__ == '__main__':
     app.run()
-    
-
